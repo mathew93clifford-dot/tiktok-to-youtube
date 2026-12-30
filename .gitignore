@@ -1,0 +1,13 @@
+# Private: these give access to your channel
+client_secret*.json
+token.json
+
+# Your own data
+user_data_tiktok.json
+captions.json
+posted.json
+videos/
+*.tmp
+log.txt
+
+__pycache__/
